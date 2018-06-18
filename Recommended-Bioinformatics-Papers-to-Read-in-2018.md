@@ -68,10 +68,26 @@ Same idea, almost same time.
 
 **## The "Best" in Genomics**
 1. **Best TF binding prediction:**
-
 Jens Keilwagen, Stefan Posch, Jan Grau. 2017  Learning from mistakes: Accurate prediction of cell type-specific transcription factor binding   https://www.biorxiv.org/content/early/2017/12/06/230011
    1. Tied first place algorithm for 2017 DREAM ENCODE challenge for predicting transcription factors. 
    1. [Extended Reading] Yuanfang Guan. 2017. GuanLab's Solution to 2017 ENCODE Transcription Factor Binding Site Prediction Challenge (Final Round 1st Place).  https://www.synapse.org/#!Synapse:syn7104742/wiki/407367
-To be replaced by manuscript. 
+      1. To be replaced by manuscript. 
    1. [Extended Reading] Daniel Quang, Xiaohui Xie. 2017 FactorNet: a deep learning framework for predicting cell type specific [cell type-specific] transcription factor binding from nucleotide-resolution sequential data. https://www.biorxiv.org/content/early/2017/06/18/151274
-Best-performing deep learning model (overall ranked #3)
+      1. Best-performing deep learning model (overall ranked #3)
+1. **Best local assembly:**
+Chong Z, Ruan J, Gao M, Zhou W, Chen T, Fan X, Ding L, Lee AY, Boutros P, Chen J, Chen K. 2017.  novoBreak: local assembly for breakpoint detection in cancer genomes. Nature Methods volume14, pages65–67 (2017) doi:10.1038/nmeth.4084
+   1. Winning solution in 2014 ICGC-TCGA DREAM 8.5 Somatic Mutation Calling Challenge
+1. **Best functioning prediction:**
+You, Ronghui, et al. "GOLabeler: Improving Sequence-based Large-scale Protein Function Prediction by Learning to Rank." bioRxiv (2017): 145763.
+   1. GOLabeler (CAFA3 winner), Rank-learning. 
+      1. [Extended Reading] Gong, Qingtian, Wei Ning, and Weidong Tian. "GoFDR: a sequence alignment based method for predicting protein functions." Methods 93 (2016): 3-14.  
+   1. GoFDR (CAFA2 winner), by identifying ‘functionally discriminative residues’
+      1. [Extended Reading] Guan Y, Myers CL, Hess DC, Barutcuoglu Z, Caudy AA, Troyanskaya OG. Predicting gene function in a hierarchical context with an ensemble of classifiers. Genome Biol. 2008;9 Suppl 1:S3. doi: 10.1186/gb-2008-9-s1-s3. Epub 2008 Jun 27.
+   1. First place in MouseFunc benchmark (first function prediction benchmark when microarray became available)
+1. **Best gene expression prediction:**
+Tapio Pahikkala. Antti Airola.  RLScore: Regularized Least-Squares Learners. Journal of Machine Learning Research 17 (2016) 1-5.  
+   1. Best performing in Gene Essentiality Sub 3.
+   1. [Extended Reading]  Jianhua Ruan. 2010. A Top-Performing Algorithm for the DREAM3 Gene Expression Prediction Challenge. PLoS One 5(2): e8944. [to be replaced with a newer one]
+      1. Winning solution for gene level prediction. 
+   1. [Extended Reading]  [To add our sub 2 paper.]
+      1. Check if sub1 was published. 
