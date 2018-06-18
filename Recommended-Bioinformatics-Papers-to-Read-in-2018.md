@@ -133,7 +133,7 @@ Zhu F, Panwar B, Dodge HH, Li H, Hampstead BM, Albin RL, Paulson HL, Guan Y. COM
 **# C. PHARMACOGENOMICS/CHEMOINFORMATICS**
 
 **## "The Essentials" in Pharmacogenomics and Chemoinformatics**
-Vacant
+1. Vacant
 
 **## "The Popular" in Pharmacogenetics and Chemoinformatics**
 1. Integrating genotype and phenotype information: an overview of the PharmGKB project
@@ -151,7 +151,7 @@ PharmGKB, a popular database
 1. Zhao B1, Sedlak JC2, Srinivas R3, Creixell P4, Pritchard JR5, Tidor B6, Lauffenburger DA7, Hemann MT. 2016. Exploiting Temporal Collateral Sensitivity in Tumor Clonal Evolution. Cell. 2016 Mar 24;165(1):234-246. doi: 10.1016/j.cell.2016.01.045. Epub 2016 Feb 25.
    1. This paper is included because of a rare-to-find idea to test drug sensitivity in a heterogeneous tumor population as it evolves and connects two fields (pharmacology and tumor heterogeneity).
 
-**## "The Best" in Pharmacogenetics and Chemoinformatics"
+**## "The Best" in Pharmacogenetics and Chemoinformatics**
 1. **The best drug sensitivity:**
 Mehreen Ali, Suleiman A. Khan, Krister Wennerberg and Tero Aittokallio.  2017. Global proteomics profiling improves drug sensitivity prediction: results from a multiomics, pan-cancer modeling approach. Bioinformatics, 2017, 1–10
    1. Best performer in NCI/DREAM7 (2012?) challenge
@@ -174,7 +174,7 @@ Hongyang Li, Bharat Panwar, Gilbert S Omenn, Yuanfang Guan. 2018. Accurate predi
    1. [next one to be replaced and turn into extended reading， being suggested to remove]
    1. [Extended Reading] Henikoff, S.; Henikoff, J.G. (1992). "Amino Acid Substitution Matrices from Protein Blocks". PNAS. 89 (22): 10915–10919. doi:10.1073/pnas.89.22.10915. PMC 50453 . PMID 1438297. The BLOSUM matrix
 
-**## "The Popular" in Computational Protein Structure"
+**## "The Popular" in Computational Protein Structure**
 1. A. Sali, T.L. Blundell. Comparative protein modelling by satisfaction of spatial restraints. J. Mol. Biol. 234, 779-815, 1993 
    1. The most popular ‘homology modeller’
 1. Söding, Johannes. "Protein homology detection by HMM–HMM comparison." Bioinformatics 21.7 (2004): 951-960.
@@ -182,7 +182,7 @@ Hongyang Li, Bharat Panwar, Gilbert S Omenn, Yuanfang Guan. 2018. Accurate predi
    1. [To add: the HMM reference paper (optional reading)]
    1. [to add: honig’s work]
 
-**## "The Best" in Computational Protein Structure"
+**## "The Best" in Computational Protein Structure**
 1. Jianyi Yang, Renxiang Yan, Ambrish Roy, Dong Xu, Jonathan Poisson, Yang Zhang.  The I-TASSER Suite: Protein structure and function prediction. Nature Methods, 12: 7-8 (2015).
    1. CASP8-CASP12 winner
       1. [Extended Reading] Zhang, Chengxin, et al. "Template‐based and free modeling of I‐TASSER and QUARK pipelines using predicted contact maps in CASP12." Proteins: Structure, Function, and Bioinformatics (2017).
