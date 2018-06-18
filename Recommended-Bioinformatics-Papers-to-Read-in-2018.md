@@ -1,4 +1,4 @@
-**# GENOMICS**
+**# A. GENOMICS**
 
 **## "The Essentials" in Genomics**
 1. Lipman, DJ; Pearson, WR (1985). "Rapid and sensitive protein similarity searches". Science. 227 (4693): 1435–41. doi:10.1126/science.2983426. PMID 2983426
@@ -93,7 +93,7 @@ Tapio Pahikkala. Antti Airola.  RLScore: Regularized Least-Squares Learners. Jou
       1. Check if sub1 was published. 
 
 
-**# CLINICAL INFORMATICS**
+**# B. CLINICAL INFORMATICS**
 
 **## "The Essentials" in Clinical Informatics**
 1. Kaplan, E. L.; Meier, P. (1958). "Nonparametric estimation from incomplete observations". J. Amer. Statist. Assn. 53(282): 457–481. doi:10.2307/2281868. JSTOR 2281868 
@@ -130,7 +130,7 @@ Zhu F, Panwar B, Dodge HH, Li H, Hampstead BM, Albin RL, Paulson HL, Guan Y. COM
 [to update with original research paper published]
 
 
-**# PHARMACOGENOMICS/CHEMOINFORMATICS**
+**# C. PHARMACOGENOMICS/CHEMOINFORMATICS**
 
 **## "The Essentials" in Pharmacogenomics and Chemoinformatics**
 Vacant
@@ -165,7 +165,7 @@ Hongyang Li, Bharat Panwar, Gilbert S Omenn, Yuanfang Guan. 2018. Accurate predi
    1. [Extended Reading] to identify Rick’s bioarchive paper
 
 
-**# COMPUTATIONAL PROTEIN STRUCTURE**
+**# D. COMPUTATIONAL PROTEIN STRUCTURE**
 
 **## "The Essentials" in Computational Protein Structure**
 1. J. U. Bowie, R. Luthy, D. Eisenberg. A method to identify protein sequences that fold into a known three-dimensional structure. Science. (1991) 253:164-170. 
@@ -193,7 +193,7 @@ Hongyang Li, Bharat Panwar, Gilbert S Omenn, Yuanfang Guan. 2018. Accurate predi
    1. Best docking and what is missing currently.
 
 
-**# PROTEOMICS AND METABOLOMICS**
+**# E. PROTEOMICS AND METABOLOMICS**
 
 **## "The Essentials" of Proteomics and Metabolomics**
 1. Seeley, P. J. et. al. ‘Observation of tissue metabolites using 31P nuclear magnetic resonance,’ Nature (1974), doi:10.1038/252285a0 
@@ -228,8 +228,51 @@ Hongyang Li, Bharat Panwar, Gilbert S Omenn, Yuanfang Guan. 2018. Accurate predi
    1. [Extended Reading] Hamady M, Knight R. Microbial community profiling for human microbiome projects: Tools, techniques, and challenges. Genome Res. 2009 Jul;19(7):1141-52. doi: 10.1101/gr.085464.108. Epub 2009 Apr 21.
 
 **## "The Best" in Proteomics and Metabolomics**
-1. **Best phophoproteomics:** to determine the technical soundness of the two, to identify alternatives.
+1. **Best phophoproteomics:**
 Zhu F, Guan Y. Predicting dynamic signaling network response under unseen perturbations.Bioinformatics. 2014 Oct;30(19):2772-8. doi: 10.1093/bioinformatics/btu382. Epub 2014 Jun 11.
+   1. To determine the technical soundness of the two, to identify alternatives
    1. Best phosphorylation time-series dynamic prediction (to determine if artifacts in performance)
       1. [Extended Reading] Nicolas Guex, Eugenia Migliavacca, Ioannis Xenarios. 2010. Multiple Imputations Applied to the DREAM3 Phosphoproteomics Challenge: A Winning Strategy. PLoS ONE 5(1): e8012. https://doi.org/10.1371/journal.pone.0008012
    1. Best imputation method (to study if simulated data. Remove if so)
+1. **Best proteomics:**
+Hongyang Li, Yuanfang Guan, 2018. Guanlab's solution to the 2018 NCI-CPTAC DREAM Proteogenomics Challenge https://www.synapse.org/#!Synapse:syn11522015/wiki/496744
+   1. Best proteomics, phosphorylation level prediction based on functional genomic data.
+
+
+**# F. MEDICAL IMAGES AND SIGNAL(ING)**
+
+**## "The Essentials" in Medical Images and Signal(ing)**
+1. Wolfram Schultz, Peter Dayan, P. Read Montague. A Neural Substrate of Prediction and Reward. Science. 1997 Mar 14;275(5306):1593-9.  [assigned reading for next semester]
+   1. The beginning of ‘adaptive optimizing control’
+   1. [Extended Reading] Chapter III Adaptation and Learning in Peter Dayan and L.F. Abbott Theoretical Neuroscience Computational and Mathematical Modeling of Neural Systems. The MIT Press. ISBN-13: 978-0-262-04199-7 (hc. : alk. paper)—978-0-262-54185-5 (pbk. : alk. paper)
+   1. [Extended Reading] Understanding vision. http://www0.cs.ucl.ac.uk/staff/Zhaoping.Li/VisionBook.html
+   1. [Extended Reading] to find: one deep learning error change paper to show shared characteristics in learning.
+
+**## "The Popular" in Medical Images and Signal(ing)**
+1. Medical imagenet http://langlotzlab.stanford.edu/imaging-datasets/
+   1. [not so important, was suggested to remove]
+1. Kermany DS, Goldbaum M, Cai W. et al. Identifying Medical Diagnoses and Treatable Diseases by Image-Based Deep Learning. Cell. 2018 Feb 22;172(5):1122-1131.e9. doi: 10.1016/j.cell.2018.02.010.
+   1. How this paper got into cell is a mystery, because there is nothing to do with ‘Cell’.  But the collection of an important dataset might be the reason behind it.
+      1. [Extended Reading] Karen Simonyan, Andrew Zisserman. VERY DEEP CONVOLUTIONAL NETWORKS FOR LARGE-SCALE IMAGE RECOGNITION https://arxiv.org/pdf/1409.1556.pdf
+      1. VGG network
+      1. [Extended Reading] See Ben Graham paper below solving the same problem. https://drive.google.com/file/d/1NSHBVwYFs2ts_fDiGEHEzamq_rR0spNd/view?usp=sharing
+      1. [Extended Reading] Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun. Deep Residual Learning for Image Recognition. https://arxiv.org/pdf/1512.03385.pdf
+      1. ResNet. 
+1. Zhou X, Franklin RA, Adler M, Jacox JB, Bailis W, Shyer JA, Flavell RA, Mayo A, Alon U, Medzhitov R.  Circuit Design Features of a Stable Two-Cell System. Cell. 2018 Feb 8;172(4):744-757.e17. doi: 10.1016/j.cell.2018.01.015. Epub 2018 Feb 1.
+
+**# "The Best" in Medical Images and Signal(ing)**
+1. Ben Graham. 2015.  Kaggle Diabetic Retinopathy Detection competition report. https://drive.google.com/file/d/1NSHBVwYFs2ts_fDiGEHEzamq_rR0spNd/view?usp=sharing
+1. Aäron van den Oord, Iryna Korshunova, Jeroen Burms, Jonas Degrave, Lionel Pigou, Pieter Buteneers, Sander Dieleman.  National Data Science Bowl model documentation https://drive.google.com/file/d/16YvWULaKJ-C_Zn0YJ2BTfEcbjXRQipwr/view?usp=sharing
+   1. 2015 First Data Science Bowl Winning Solution, sea small animal classification, end-to-end classification model
+1. Tencia Lee, Qi Liu, 2016 Automatic Left ventricle volume calculation in cardiac MRI using Convolutional Neural Network https://drive.google.com/file/d/1IBlso7GIA_vg8hsnpDQCVuTYhP3rKTpL/view?usp=sharing
+   1. 2016 Second Data Science Bowl Winning Solution, heart ventricle segmentation, segmentation model
+      1. [Extended Reading] Olaf Ronneberger, Philipp Fischer, and Thomas Brox. 2015. U-Net: Convolutional Networks for Biomedical Image Segmentation. https://arxiv.org/pdf/1505.04597.pdf
+      1. [Extended Reading] Ultrasound nerve writeup.
+1. Fangzhou Liao, Ming Liang, Zhe Li, Xiaolin Hu,  Sen Song.  Evaluate the Malignancy of Pulmonary Nodules Using the 3D Deep Leaky Noisy-or Network https://arxiv.org/pdf/1711.08324.pdf
+   1. 2017 Third Data Science Bowl Winning Solution, lung cancer, 3D RCNN
+1.    2018 Data Science Bowl Top Solution Collection Put together by Yuanfang Guan (Gold Medal rank #9/3634 teams) from Kaggle Discussion Threads https://docs.google.com/document/d/1esAd0DbigZkDhjZ7omjtNC3sWTidqoUQnvozeJdBcg0/edit?usp=sharing
+1. Candidates: 1. Brain mri. Tadpole TeamAlgosForGood8 AD (can combine with iseg-2017 MRI http://iseg2017.web.unc.edu/rules/results/ , WMH, as one reading)
+1. [one spot reserved for result paper for menaloma segmentation/classification  -wait for results, or combine with tencia’s paper if no new method]
+1. [one spot reserved for a signal competition papers]
+1. [one spot for physionet winner, expected on Sep 1 to meet fall semester timeline. https://www.physionet.org/challenge/2018/]
+
