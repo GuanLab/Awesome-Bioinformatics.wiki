@@ -1,6 +1,6 @@
-**# Genomics**
+**# GENOMICS**
 
-**## The "Essentials" in Genomics**
+**## "The Essentials" in Genomics**
 1. Lipman, DJ; Pearson, WR (1985). "Rapid and sensitive protein similarity searches". Science. 227 (4693): 1435–41. doi:10.1126/science.2983426. PMID 2983426
 FASTA paper.
    1. [Extended Reading] The BLAST paper: Altschul SF, Gish W, Miller W, Myers EW, Lipman DJ. 1990. Basic local alignment search tool. J Mol Biol. 1990 Oct 5;215(3):403-10.
@@ -11,7 +11,7 @@ MEME, the first motif discovery.
    1. [Extended Reading] P. Dempster, N. M. Laird and D. B. Rubin. 1977. Maximum Likelihood from Incomplete Data via the EM Algorithm. Journal of the Royal Statistical Society. Series B (Methodological) Vol. 39, No. 1 (1977), pp. 1-38
 The founding father of the mostly used method --EM-- in biostatistics.
 
-**## The "Popular" in Genomics**
+**## "The Popular" in Genomics**
 1. Trapnell C, Williams B, Pertea G, Mortazavi AGK, van Baren M, Salzberg S, Wold B, Pachter L: Transcript assembly and quantification by RNA-Seq reveals unannotated transcripts and isoform switching during cell differentiation. Nature Biotechnology. 2010, 28: 511-515. 10.1038/nbt.1621.
 First -seq alignment.
 1. Ernst J, Kellis M. ChromHMM: automating chromatin-state discovery and characterization. 2012. Nat Methods. 2012 Feb 28;9(3):215-6. doi: 10.1038/nmeth.1906.
@@ -66,7 +66,7 @@ Same idea, almost same time.
 1. The Cancer Genome Atlas Network. Comprehensive molecular portraits of human breast tumours. Nature. 2012 Oct 4;490(7418):61-70. doi: 10.1038/nature11412. Epub 2012 Sep 23.
    1. Included because this is a paper providing a background very relevant to many labs in our department.
 
-**## The "Best" in Genomics**
+**## "The Best" in Genomics**
 1. **Best TF binding prediction:**
 Jens Keilwagen, Stefan Posch, Jan Grau. 2017  Learning from mistakes: Accurate prediction of cell type-specific transcription factor binding   https://www.biorxiv.org/content/early/2017/12/06/230011
    1. Tied first place algorithm for 2017 DREAM ENCODE challenge for predicting transcription factors. 
@@ -91,3 +91,9 @@ Tapio Pahikkala. Antti Airola.  RLScore: Regularized Least-Squares Learners. Jou
       1. Winning solution for gene level prediction. 
    1. [Extended Reading]  [To add our sub 2 paper.]
       1. Check if sub1 was published. 
+
+
+**# CLINICAL INFORMATICS**
+
+**## "The Essentials" in Clinical Informatics**
+
