@@ -67,7 +67,7 @@ Same idea, almost same time.
    1. Included because this is a paper providing a background very relevant to many labs in our department.
 
 **## The "Best" in Genomics**
-1. Best TF binding prediction: 
+1. **Best TF binding prediction:**
 Jens Keilwagen, Stefan Posch, Jan Grau. 2017  Learning from mistakes: Accurate prediction of cell type-specific transcription factor binding   https://www.biorxiv.org/content/early/2017/12/06/230011
 Tied first place algorithm for 2017 DREAM ENCODE challenge for predicting transcription factors. 
    1. [Extended Reading] Yuanfang Guan. 2017. GuanLab's Solution to 2017 ENCODE Transcription Factor Binding Site Prediction Challenge (Final Round 1st Place).  https://www.synapse.org/#!Synapse:syn7104742/wiki/407367
