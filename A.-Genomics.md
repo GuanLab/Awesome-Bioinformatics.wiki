@@ -2,7 +2,7 @@
 
 **## "The Essentials" in Genomics**
 1. Lipman, DJ; Pearson, WR (1985). "Rapid and sensitive protein similarity searches". Science. 227 (4693): 1435–41. doi:10.1126/science.2983426. PMID 2983426. https://www.ncbi.nlm.nih.gov/pubmed/2983426
-   1. FASTA paper.
+   FASTA paper.
       1. [Extended Reading] The BLAST paper: Altschul SF, Gish W, Miller W, Myers EW, Lipman DJ. 1990. Basic local alignment search tool. J Mol Biol. 1990 Oct 5;215(3):403-10. https://www.ncbi.nlm.nih.gov/pubmed/2231712
       1. [to read to decide] Karlin, S. & Altschul, S.F. (1990) "Methods for assessing the statistical significance of molecular sequence features by using general scoring schemes." Proc. Natl. Acad. Sci. USA 87:2264-2268. https://www.ncbi.nlm.nih.gov/pubmed/2315319
       1. [Extended Reading] Needleman and Wunsch
