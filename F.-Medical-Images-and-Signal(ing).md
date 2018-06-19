@@ -33,5 +33,5 @@
 1. Candidates: 1. Brain mri. Tadpole TeamAlgosForGood8 AD (can combine with iseg-2017 MRI http://iseg2017.web.unc.edu/rules/results/ , WMH, as one reading)
 1. [one spot reserved for result paper for menaloma segmentation/classification  -wait for results, or combine with tencia’s paper if no new method]
 1. [one spot reserved for a signal competition papers]
-1. [one spot for physionet winner, expected on Sep 1 to meet fall semester timeline. https://www.physionet.org/challenge/2018/.]
+1. [one spot for physionet winner, expected on Sep 1 to meet fall semester timeline. https://www.physionet.org/challenge/2018/ ]
 
