@@ -25,11 +25,11 @@
    First real-time profiling
 1.  Mathias Wilhelm, Judith Schlegl, Hannes Hahne, Amin Moghaddas Gholami, Marcus Lieberenz, Mikhail M. Savitski, Emanuel Ziegler, Lars Butzmann, Siegfried Gessulat, Harald Marx, Toby Mathieson, Simone Lemeer, Karsten Schnatbaum, Ulf Reimer, Holger Wenschuh, Martin Mollenhauer, Julia Slotta-Huspenina, Joos-Hendrik Boese, Marcus Bantscheff, Anja Gerstmair, Franz Faerber & Bernhard Kuster. 2014.  Mass-spectrometry-based draft of the human proteome. https://www.ncbi.nlm.nih.gov/pubmed/24870543. [data accumulation]
 
-   The first pan-tissue proteome 
+      The first pan-tissue proteome 
 
       1. [Extended Reading] Min-Sik Kim, Sneha M. Pinto[…]Akhilesh Pandey. 2014.  A draft map of the human proteome. Nature volume509, pages575–581 (29 May 2014)  doi:10.1038/nature13302. https://www.nature.com/articles/nature13302.
 
-   Back-to-back publication. Other resources:
+      Back-to-back publication. Other resources:
 
       1. [Extended Reading]  MSQuant, an open source platform for mass spectrometry-based quantitative proteomics. Mortensen P1, Gouw JW, Olsen JV, Ong SE, Rigbolt KT, Bunkenborg J, Cox J, Foster LJ, Heck AJ, Blagoev B, Andersen JS, Mann M. Author information. https://www.ncbi.nlm.nih.gov/pubmed/19888749.
       1. [Extended Reading]  Building ProteomeTools based on a complete synthetic human proteome. Zolg DP, Wilhelm M, Schnatbaum K, Zerweck J, Knaute T, Delanghe B, Bailey DJ, Gessulat S, Ehrlich HC, Weininger M, Yu P, Schlegl J, Kramer K, Schmidt T, Kusebauch U, Deutsch EW, Aebersold R, Moritz RL, Wenschuh H, Moehring T, Aiche S, Huhmer A, Reimer U, Kuster B.Nat Methods. 2017 Mar;14(3):259-262. doi: 10.1038/nmeth.4153. Epub 2017 Jan 30.PMID: 28135259. https://www.nature.com/articles/nmeth.4153.
