@@ -2,9 +2,11 @@
 
 **## "The Essentials" in Clinical Informatics**
 1. Kaplan, E. L.; Meier, P. (1958). "Nonparametric estimation from incomplete observations". J. Amer. Statist. Assn. 53(282): 457–481. doi:10.2307/2281868. JSTOR 2281868. https://web.stanford.edu/~lutian/coursepdf/KMpaper.pdf.
-   1. K-M curve
+
+   K-M curve
 1. Cox, David R (1972). "Regression Models and Life-Tables". Journal of the Royal Statistical Society, Series B. 34 (2): 187–220. JSTOR 2985181. MR 0341758. http://www.stat.cmu.edu/~ryantibs/journalclub/cox_1972.pdf.
-   1. The Cox Model
+
+   The Cox Model
       1. [Extended Reading] PING WANG, YAN LI, CHANDAN K. REDDY,  Machine Learning for Survival Analysis: A Survey. https://arxiv.org/pdf/1708.04649.pdf
 
 **## "The Popular" in Clinical Informatics**
