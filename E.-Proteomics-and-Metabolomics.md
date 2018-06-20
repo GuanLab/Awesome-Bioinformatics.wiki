@@ -26,6 +26,7 @@
 1.  Mathias Wilhelm, Judith Schlegl, Hannes Hahne, Amin Moghaddas Gholami, Marcus Lieberenz, Mikhail M. Savitski, Emanuel Ziegler, Lars Butzmann, Siegfried Gessulat, Harald Marx, Toby Mathieson, Simone Lemeer, Karsten Schnatbaum, Ulf Reimer, Holger Wenschuh, Martin Mollenhauer, Julia Slotta-Huspenina, Joos-Hendrik Boese, Marcus Bantscheff, Anja Gerstmair, Franz Faerber & Bernhard Kuster. 2014.  Mass-spectrometry-based draft of the human proteome. https://www.ncbi.nlm.nih.gov/pubmed/24870543. [data accumulation]
 
    The first pan-tissue proteome 
+
       1. [Extended Reading] Min-Sik Kim, Sneha M. Pinto[…]Akhilesh Pandey. 2014.  A draft map of the human proteome. Nature volume509, pages575–581 (29 May 2014)  doi:10.1038/nature13302. https://www.nature.com/articles/nature13302.
 
    Back-to-back publication. Other resources:
