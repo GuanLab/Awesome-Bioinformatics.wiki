@@ -23,18 +23,23 @@ b. Fisher, 1921. Studies in crop variation. https://digital.library.adelaide.edu
 
          The founding father of the multiple testing business.
       1. [Extended Reading] Wellcome Trust Case Control Consortium. Genome-wide association study of 14,000 cases of seven common diseases and 3,000 shared controls. Nature 447, 661-78 (2007). https://www.nature.com/articles/nature05911.
-         1. The whole idea of polygenic risk scores is a landmark concept that later got a lot more. 
+
+         The whole idea of polygenic risk scores is a landmark concept that later got a lot more. 
 1. John W. Park, M.D., Minetta C. Liu, M.D., Douglas Yee, M.D., Christina Yau, Ph.D., Laura J. van ’t Veer, Ph.D., W. Fraser Symmans, M.D., Melissa Paoloni, D.V.M., Jane Perlmutter, Ph.D., Nola M. Hylton, Ph.D., Michael Hogarth, M.D., Angela DeMichele, M.D., Meredith B. Buxton, Ph.D., et al., for the I-SPY 2 Investigators. Adaptive Randomization of Neratinib in Early Breast Cancer. July 7, 2016 N Engl J Med 2016; 375:11-22. DOI: 10.1056/NEJMoa1513750. https://www.nejm.org/doi/full/10.1056/NEJMoa1513750.
-   1. The I-SPY trial is the first phase 2 trial to allow candidate drug to reach phase 3 with 80% less patient enrolled, thus potentially saving $1 Billion in drug development cost
+
+   The I-SPY trial is the first phase 2 trial to allow candidate drug to reach phase 3 with 80% less patient enrolled, thus potentially saving $1 Billion in drug development cost
 
 **## "The Best" in Clinical Informatics**
 1. **Best Survival Model:**
 Guan, Y. 2015.  Generalizing​ ​right-censored​ ​data​ ​into​ ​standard​ ​regression​ ​problem​ ​through​ ​complete ranking. http://guanlab.ccmb.med.umich.edu/yuanfang/Guan_rank.pdf.
-   1. Best-performing survival model in 2015 ALS Prize4Life DREAM challenge, the 2017 Multiple Myeloma DREAM challenge.  Generalizing right censored data to standard regression problem.
+
+   Best-performing survival model in 2015 ALS Prize4Life DREAM challenge, the 2017 Multiple Myeloma DREAM challenge.  Generalizing right censored data to standard regression problem.
       1. [Extended Reading]  Huang Z, Zhang H, Boss J, Goutman SA, Mukherjee B, Dinov ID, Guan Y; Pooled Resource Open-Access ALS Clinical Trials Consortium. 2017. Complete hazard ranking to analyze right-censored data: An ALS survival study. PLoS Comput Biol. 2017 Dec 18;13(12):e1005887. doi: 10.1371/journal.pcbi.1005887. eCollection 2017 Dec. https://www.ncbi.nlm.nih.gov/pubmed/29253881.
-   1. Best-performing survival model in 2015 ALS Prize4Life DREAM challenge
+
+   Best-performing survival model in 2015 ALS Prize4Life DREAM challenge
 1. **Best model for mixed cohorts:**
 Zhu F, Panwar B, Dodge HH, Li H, Hampstead BM, Albin RL, Paulson HL, Guan Y. COMPASS: A computational model to predict changes in MMSE scores 24-months after initial assessment of Alzheimer's disease. Sci Rep. 2016 Oct 5;6:34567. doi: 10.1038/srep34567. https://www.nature.com/articles/srep34567.
-   1. Winning model’s base learner for Alzheimer’s BigData Challenge, Rheumatoid Arthritis Challenge, ALS Prize4Life DREAM challenge, Multiple Myeloma DREAM challenge, adaptive GPR. 
+
+   Winning model’s base learner for Alzheimer’s BigData Challenge, Rheumatoid Arthritis Challenge, ALS Prize4Life DREAM challenge, Multiple Myeloma DREAM challenge, adaptive GPR. 
 1. **Best Cox parameter tuning:**
 [to update with original research paper published]
