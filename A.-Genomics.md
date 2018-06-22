@@ -113,6 +113,10 @@
 1. The Cancer Genome Atlas Network. Comprehensive molecular portraits of human breast tumours. Nature. 2012 Oct 4;490(7418):61-70. doi: 10.1038/nature11412. Epub 2012 Sep 23. https://www.ncbi.nlm.nih.gov/pubmed/23000897.
 
    Included because this is a paper providing a background very relevant to many labs in our department.
+1. Y. Hao et al., Semi-supervised Learning Predicts Approximately One Third of the Alternative Splicing Isoforms as Functional Proteins. Cell Rep. 12, 183–189 (2015). https://www.ncbi.nlm.nih.gov/pubmed/26146086
+
+   Predict alternative splicing isoforms
+
 
 **## "The Best" in Genomics**
 1. **Best TF binding prediction:**
