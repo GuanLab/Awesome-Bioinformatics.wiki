@@ -191,6 +191,9 @@
 1. M. M. Hoffman et al., Unsupervised pattern discovery in human chromatin structure through genomic segmentation. Nat. Methods. 9, 473–476 (2012). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3340533/
 
    A dynamic Bayesian network method for pattern discovery
+1. R. V. Eck, M. O. Dayhoff, Evolution of the structure of ferredoxin based on living relics of primitive amino Acid sequences. Science. 152, 363–366 (1966). https://www.ncbi.nlm.nih.gov/pubmed/17775169
+
+   Develop the one-letter code used for amino acids by Margaret Dayhoff “the mother and father of bioinformatics”
 
 
 **## "The Best" in Genomics**
