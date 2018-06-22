@@ -20,6 +20,9 @@
 
    MEME, the first motif discovery. 
       1. [Extended Reading] P. Dempster, N. M. Laird and D. B. Rubin. 1977. Maximum Likelihood from Incomplete Data via the EM Algorithm. Journal of the Royal Statistical Society. Series B (Methodological) Vol. 39, No. 1 (1977), pp. 1-38. http://web.mit.edu/6.435/www/Dempster77.pdf
+
+         A broadly applicable algorithm for computing maximum likelihood estimates from incomplete data is presented at various levels of generality. Theory showing the monotone behaviour of the likelihood and convergence of the algorithm is derived. Many examples are sketched, including missing value situations, applications to grouped, censored or truncated data, finite mixture models, variance component estimation, hyperparameter estimation, iteratively reweighted least squares and factor analysis.
+
    1. The founding father of the mostly used method --EM-- in biostatistics.
 
 **## "The Popular" in Genomics**
