@@ -116,6 +116,81 @@
 1. Y. Hao et al., Semi-supervised Learning Predicts Approximately One Third of the Alternative Splicing Isoforms as Functional Proteins. Cell Rep. 12, 183–189 (2015). https://www.ncbi.nlm.nih.gov/pubmed/26146086
 
    Predict alternative splicing isoforms
+1. A. Subramanian et al., Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc. Natl. Acad. Sci. U. S. A. 102, 15545–15550 (2005). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1239896/
+
+   Creation of the Gene Set Enrichment Analysis (GSEA) method
+
+1. Q. Pan, O. Shai, L. J. Lee, B. J. Frey, B. J. Blencowe, Deep surveying of alternative splicing complexity in the human transcriptome by high-throughput sequencing. Nat. Genet. 40, 1413–1415 (2008). https://www.ncbi.nlm.nih.gov/pubmed/18978789
+
+   A comprehensive study of alternative splicing complexity in human tissues.
+
+1. L. Maaten, G. Hinton, Visualizing Data using t-SNE. Journal of Machine Learning Research 9 (2008) 2579-2605 http://www.jmlr.org/papers/v9/vandermaaten08a.html
+
+   Creation of the t-SNE visualization method
+
+1. Y. Katz, E. T. Wang, E. M. Airoldi, C. B. Burge, Analysis and design of RNA sequencing experiments for identifying isoform regulation. Nat. Methods. 7, 1009–1015 (2010). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3037023/
+
+   A statistical model to estimate expression of alternatively spliced exons and isoforms
+
+1. E. E. Schadt, S. Woo, K. Hao, Bayesian method to predict individual SNP genotypes from gene expression data. Nat. Genet. 44, 603–608 (2012) https://www.ncbi.nlm.nih.gov/pubmed/22484626
+
+   A Bayesian approach to predict SNP genotypes based on RNA expression data
+
+1. J. Dutkowski et al., A gene ontology inferred from molecular networks. Nat. Biotechnol. 31, 38–45 (2013). https://www.ncbi.nlm.nih.gov/pubmed/23242164
+
+   A method to automatically create GO using gene networks
+
+1. M. Hofree, J. P. Shen, H. Carter, A. Gross, T. Ideker, Network-based stratification of tumor mutations. Nat. Methods. 10, 1108–1115 (2013). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866081/
+
+   A network approach for stratification of tumor mutations and subtype clustering
+
+1. E. R. Gamazon et al., A gene-based association method for mapping traits using reference transcriptome data. Nat. Genet. 47, 1091–1098 (2015). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4552594/
+
+   A method to associate genetic variation with phenotype
+
+1. C. Dwork et al., STATISTICS. The reusable holdout: Preserving validity in adaptive data analysis. Science. 349, 636–638 (2015). https://www.ncbi.nlm.nih.gov/pubmed/26250683
+
+   A method to reuse holdout data sets
+
+1. H. Y. Xiong et al., RNA splicing. The human splicing code reveals new insights into the genetic determinants of disease. Science. 347, 1254806 (2015). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4362528/
+
+   A method to associate genetic variation with splicing and disease
+
+1. B. Wang, J. Zhu, E. Pierson, D. Ramazzotti, S. Batzoglou, Visualization and analysis of single-cell RNA-seq data by kernel-based similarity learning. Nat. Methods. 14, 414–416 (2017). https://www.ncbi.nlm.nih.gov/pubmed/28263960
+
+   A method to cluster single-cell RNA-seq data
+
+1. T. Nguyen, R. Tagett, D. Diaz, S. Draghici, A novel approach for data integration and disease subtyping. Genome Res. 27, 2025–2039 (2017). https://www.ncbi.nlm.nih.gov/pubmed/29066617
+
+   A method to integrate multiple genomic data and cluster disease subtypes
+
+1. R. Middleton et al., IRFinder: assessing the impact of intron retention on mammalian gene expression. Genome Biol. 18, 51 (2017). https://www.ncbi.nlm.nih.gov/pubmed/28298237
+
+   A database of detecting (intron retention) IR from RNA-seq
+
+1. T. A. Hopf et al., Mutation effects predicted from sequence co-variation. Nat. Biotechnol. 35, 128–135 (2017). https://www.ncbi.nlm.nih.gov/pubmed/28092658
+
+   A method to predict mutational effects considering residue dependencies between positions
+
+1. V. Y. Kiselev et al., SC3: consensus clustering of single-cell RNA-seq data. Nat. Methods. 14, 483–486 (2017). https://www.ncbi.nlm.nih.gov/pubmed/28346451
+
+   A method to cluster single cell RNA-seq data
+
+1. L. Haghverdi, A. T. L. Lun, M. D. Morgan, J. C. Marioni, Batch effects in single-cell RNA-sequencing data are corrected by matching mutual nearest neighbors. Nat. Biotechnol. 36, 421–427 (2018). https://www.nature.com/articles/nbt.4091
+
+   A method for batch correction of single cell RNA-seq data based on the detection of mutual nearest neighbors (MNNs)
+
+1. P. Nowell, The clonal evolution of tumor cell populations. Science. 194, 23–28 (1976). https://www.ncbi.nlm.nih.gov/pubmed/959840
+
+   The original idea of “tumor progression results from acquired genetic variability within the original clone allowing sequential selection of more aggressive sublines”
+
+1. N. Beerenwinkel, R. F. Schwarz, M. Gerstung, F. Markowetz, Cancer evolution: mathematical models and computational inference. Syst. Biol. 64, e1–25 (2015). https://www.ncbi.nlm.nih.gov/pubmed/25293804
+
+   A review of mathematical models of cancer evolution
+
+1. M. M. Hoffman et al., Unsupervised pattern discovery in human chromatin structure through genomic segmentation. Nat. Methods. 9, 473–476 (2012). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3340533/
+
+   A dynamic Bayesian network method for pattern discovery
 
 
 **## "The Best" in Genomics**
