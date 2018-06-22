@@ -3,13 +3,20 @@
 **## "The Essentials" in Genomics**
 1. Lipman, DJ; Pearson, WR (1985). "Rapid and sensitive protein similarity searches". Science. 227 (4693): 1435–41. doi:10.1126/science.2983426. PMID 2983426. https://www.ncbi.nlm.nih.gov/pubmed/2983426
 
-   An algorithm that searches for similarities between newly determined amino acid sequences and previously known amino acid sequences allows for more efficient protein database searches in for scientists.  The algorithm finds regions of similar sequence and scores them based upon how much they resemble each other using an amino acid replacability matrix. A higher matrix score indicates amino acid replacements which occur more often during evolution.
+   An algorithm that searches for similarities between newly determined amino acid sequences and previously known amino acid sequences allows for more efficient protein database searches in for scientists.  The algorithm finds regions of similar sequence and scores them based upon how much they resemble each other using an amino acid replacability matrix. A higher matrix score indicates amino acid replacements which occur more often during evolution. The implementation of this algorithm into microcomputers will allow sensitive protein database searches to become a routine procedure for molecular biologists.
 
    FASTA paper. 
       1. [Extended Reading] The BLAST paper: Altschul SF, Gish W, Miller W, Myers EW, Lipman DJ. 1990. Basic local alignment search tool. J Mol Biol. 1990 Oct 5;215(3):403-10. https://www.ncbi.nlm.nih.gov/pubmed/2231712
+
+         BLAST, or basic local alignment search tool, is a new approach to rapid sequence comparison. It directly estimates alignments that optimize the maximal segment pair (MSP) score, and this method is very "simple and robust." BLAST is flexible in that it can be applied to several different contexts and in many different ways. In comparison to existing sequence comparison tools that have similar sensitivity, BLAST is an order of magnitude faster.
+
       1. [to read to decide] Karlin, S. & Altschul, S.F. (1990) "Methods for assessing the statistical significance of molecular sequence features by using general scoring schemes." Proc. Natl. Acad. Sci. USA 87:2264-2268. https://www.ncbi.nlm.nih.gov/pubmed/2315319
+
+         An unusual pattern in a nucleic acid or protein sequence or a region of strong similarity shared by two or more sequences may have biological significance. It is therefore desirable to know whether such a pattern can have arisen simply by chance. To identify interesting sequence patterns, appropriate scoring values can be assigned to the individual residues of a single sequence or to sets of residues when several sequences are compared. Using an appropriate random model, we present a theory that provides precise numerical formulas for assessing the statistical significance of any region with high aggregate score. 
       1. [Extended Reading] Needleman and Wunsch
 1. Bailey TL, Elkan C. 1994. Fitting a mixture model by expectation maximization to discover motifs in biopolymers. Proc Int Conf Intell Syst Mol Biol. 1994;2:28-36. https://www.ncbi.nlm.nih.gov/pubmed/?term=Fitting+a+mixture+model+by+expectation+maximization+to+discover+motifs+in+biopolymers [next to remove from essential]
+
+   The algorithm described in this paper discovers one or more motifs in a collection of DNA or protein sequences by using the technique of expectation maximization to fit a two-component finite mixture model to the set of sequences. Multiple motifs are found by fitting a mixture model to the data, probabilistically erasing the occurrences of the motif thus found, and repeating the process to find successive motifs. The algorithm estimates how many times each motif occurs in each sequence in the dataset and outputs an alignment of the occurrences of the motif. The algorithm is capable of discovering several different motifs with differing numbers of occurrences in a single dataset.
 
    MEME, the first motif discovery. 
       1. [Extended Reading] P. Dempster, N. M. Laird and D. B. Rubin. 1977. Maximum Likelihood from Incomplete Data via the EM Algorithm. Journal of the Royal Statistical Society. Series B (Methodological) Vol. 39, No. 1 (1977), pp. 1-38. http://web.mit.edu/6.435/www/Dempster77.pdf
