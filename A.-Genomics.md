@@ -7,10 +7,10 @@
 
    FASTA paper. 
       1. [Extended Reading] The BLAST paper: Altschul SF, Gish W, Miller W, Myers EW, Lipman DJ. 1990. Basic local alignment search tool. J Mol Biol. 1990 Oct 5;215(3):403-10. https://www.ncbi.nlm.nih.gov/pubmed/2231712
-
+ <pre>
          BLAST, or basic local alignment search tool, is a new approach to rapid sequence comparison. It directly estimates alignments that optimize the maximal segment pair (MSP) score, and this method is very "simple and robust." BLAST is flexible in that it can be applied to several different contexts and in many different ways. In comparison to existing sequence comparison tools that have similar sensitivity, BLAST is an order of magnitude faster.
-
-      1. [to read to decide] Karlin, S. & Altschul, S.F. (1990) "Methods for assessing the statistical significance of molecular sequence features by using general scoring schemes." Proc. Natl. Acad. Sci. USA 87:2264-2268. https://www.ncbi.nlm.nih.gov/pubmed/2315319
+</pre>
+      1. [Extended Reading] Karlin, S. & Altschul, S.F. (1990) "Methods for assessing the statistical significance of molecular sequence features by using general scoring schemes." Proc. Natl. Acad. Sci. USA 87:2264-2268. https://www.ncbi.nlm.nih.gov/pubmed/2315319
 
          An unusual pattern in a nucleic acid or protein sequence or a region of strong similarity shared by two or more sequences may have biological significance. It is therefore desirable to know whether such a pattern can have arisen simply by chance. To identify interesting sequence patterns, appropriate scoring values can be assigned to the individual residues of a single sequence or to sets of residues when several sequences are compared. Using an appropriate random model, we present a theory that provides precise numerical formulas for assessing the statistical significance of any region with high aggregate score. 
       1. [Extended Reading] Needleman and Wunsch
