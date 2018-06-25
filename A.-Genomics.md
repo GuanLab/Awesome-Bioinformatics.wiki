@@ -128,147 +128,172 @@
 
       1. [Extended Reading] Jakobsson M1, Scholz SW, Scheet P, Gibbs JR, VanLiere JM, Fung HC, Szpiech ZA, Degnan JH, Wang K, Guerreiro R, Bras JM, Schymick JC, Hernandez DG, Traynor BJ, Simon-Sanchez J, Matarin M, Britton A, van de Leemput J, Rafferty I, Bucan M, Cann HM, Hardy JA, Rosenberg NA, Singleton AB.  Genotype, haplotype and copy-number variation in worldwide human populations. Nature. 2008 Feb 21;451(7181):998-1003. doi: 10.1038/nature06742. https://www.nature.com/articles/nature06742.
    
-   Same idea, almost same time.
+         >Same idea, almost same time.
+
       1. [Extended Reading] Campbell CD1, Ogburn EL, Lunetta KL, Lyon HN, Freedman ML, Groop LC, Altshuler D, Ardlie KG, Hirschhorn JN. Demonstrating stratification in a European American population. Nat Genet. 2005 Aug;37(8):868-72. Epub 2005 Jul 24. https://www.nature.com/articles/ng1607.
 
-   Stratification paper before SNPs
+         >Stratification paper before SNPs
+
 1. Tomlins SA, Rhodes DR, Perner S, Dhanasekaran SM, Mehra R, Sun XW, Varambally S, Cao X, Tchinda J, Kuefer R, Lee C, Montie JE, Shah RB, Pienta KJ, Rubin MA, Chinnaiyan AM. Science. 2005 Oct 28;310(5748):644-8. Recurrent Fusion of TMPRSS2 and ETS Transcription Factor Genes in Prostate Cancer. https://www.ncbi.nlm.nih.gov/pubmed/16254181.
 
-   First fusion in cancer being detected by genomics approach.
+   >First fusion in cancer being detected by genomics approach.
+
    1. [Extended Reading] MacDonald JW, Ghosh D. COPA—cancer outlier profile analysis.  Bioinformatics. 2006 Dec 1;22(23):2950-1. Epub 2006 Aug 7. https://www.ncbi.nlm.nih.gov/pubmed/16895932.
+
 1. Zhang Y, Liu T, Meyer CA, Eeckhoute J, Johnson DS, Bernstein BE, Nusbaum C, Myers RM, Brown M, Li W, Liu XS. MACS - Model-based Analysis for ChIP-Seq.Genome Biol. 2008;9(9):R137. doi: 10.1186/gb-2008-9-9-r137. Epub 2008 Sep 17. https://genomebiology.biomedcentral.com/articles/10.1186/gb-2008-9-9-r137.
 
-   Most popular peak caller.
+   >Most popular peak caller.
+
 1. Adamson B, Norman TM, Jost M, Cho MY, et al. Cell. 2016 Dec 15;167(7):1867-1882.e21. doi: 10.1016/j.cell.2016.11.048A Multiplexed Single-Cell CRISPR Screening Platform Enables Systematic Dissection of the Unfolded Protein Response. https://www.ncbi.nlm.nih.gov/pubmed/27984733.
 
-   Purturb-seq. 
+   >Purturb-seq. 
+
    1. [Extended Reading] Dixit A1, Parnas O2, Li B2, Chen J1, Fulco CP3, Jerby-Arnon L2, Marjanovic ND4, Dionne D2, Burks T2, Raychowdhury R2, Adamson B5, Norman TM5, Lander ES6, Weissman JS7, Friedman N8, Regev A9. Perturb-Seq: Dissecting Molecular Circuits with Scalable Single-Cell RNA Profiling of Pooled Genetic Screens.  Cell. 2016 Dec 15;167(7):1853-1866.e17. doi: 10.1016/j.cell.2016.11.038. https://www.ncbi.nlm.nih.gov/pubmed/27984732.
+
 1. Ashburner M., Ball C. A., Blake J. A., Botsteini D., Butler H., et al. , 2000.  Gene ontology: tool for the unification of biology. The Gene Ontology Consortium. Nat. Genet. 25: 25–29. https://www.ncbi.nlm.nih.gov/pubmed/10802651.
    
-   Creation of the Gene Ontology.
+   >Creation of the Gene Ontology.
+
    1. [Extended Reading] David Botstein,1 and Gerald R. Fink. Yeast: An Experimental Organism for 21st Century Biology. Genetics. 2011 Nov; 189(3): 695–704. doi:  10.1534/genetics.111.130765. http://www.genetics.org/content/189/3/695.article-info.
+
 1. Venter JC1, Remington K, Heidelberg JF, Halpern AL, Rusch D, Eisen JA, Wu D, Paulsen I, Nelson KE, Nelson W, Fouts DE, Levy S, Knap AH, Lomas MW,Nealson K, White O, Peterson J, Hoffman J, Parsons R, Baden-Tillson H, Pfannkoch C, Rogers YH, Smith HO. Environmental genome shotgun sequencing of the Sargasso Sea. Science. 2004 Apr 2;304(5667):66-74. Epub 2004 Mar 4. https://www.ncbi.nlm.nih.gov/pubmed/15001713.
 
-   The idea of using short-gun to find out species diversity. 
+   >The idea of using short-gun to find out species diversity. 
+
    1. [Extended Reading] Turnbaugh PJ1, Hamady M, Yatsunenko T, Cantarel BL, Duncan A, Ley RE, Sogin ML, Jones WJ, Roe BA, Affourtit JP, Egholm M, Henrissat B, Heath AC,Knight R, Gordon JI. Nature. 2009 Jan 22;457(7228):480-4. doi: 10.1038/nature07540. Epub 2008 Nov 30. A core gut microbiome in obese and lean twins. https://www.nature.com/articles/nature07540.
+
    1. [Extended Reading] Diversity of the human intestinal microbial flora. Science. 2005 Jun 10;308(5728):1635-8. Ep..ub 2005 Apr 14. Eckburg PB1, Bik EM, Bernstein CN, Purdom E, Dethlefsen L, Sargent M, Gill SR, Nelson KE, Relman DA. https://www.ncbi.nlm.nih.gov/pubmed/15831718.
+
 1. The Cancer Genome Atlas Network. Comprehensive molecular portraits of human breast tumours. Nature. 2012 Oct 4;490(7418):61-70. doi: 10.1038/nature11412. Epub 2012 Sep 23. https://www.ncbi.nlm.nih.gov/pubmed/23000897.
 
-   Included because this is a paper providing a background very relevant to many labs in our department.
+   >Included because this is a paper providing a background very relevant to many labs in our department.
+
 1. Y. Hao et al., Semi-supervised Learning Predicts Approximately One Third of the Alternative Splicing Isoforms as Functional Proteins. Cell Rep. 12, 183–189 (2015). https://www.ncbi.nlm.nih.gov/pubmed/26146086
 
-   Predict alternative splicing isoforms
+   >Predict alternative splicing isoforms
+
 1. A. Subramanian et al., Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc. Natl. Acad. Sci. U. S. A. 102, 15545–15550 (2005). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1239896/
 
-   Creation of the Gene Set Enrichment Analysis (GSEA) method
+   >Creation of the Gene Set Enrichment Analysis (GSEA) method
 
 1. Q. Pan, O. Shai, L. J. Lee, B. J. Frey, B. J. Blencowe, Deep surveying of alternative splicing complexity in the human transcriptome by high-throughput sequencing. Nat. Genet. 40, 1413–1415 (2008). https://www.ncbi.nlm.nih.gov/pubmed/18978789
 
-   A comprehensive study of alternative splicing complexity in human tissues.
+   >A comprehensive study of alternative splicing complexity in human tissues.
 
 1. L. Maaten, G. Hinton, Visualizing Data using t-SNE. Journal of Machine Learning Research 9 (2008) 2579-2605 http://www.jmlr.org/papers/v9/vandermaaten08a.html
 
-   Creation of the t-SNE visualization method
+   >Creation of the t-SNE visualization method
 
 1. Y. Katz, E. T. Wang, E. M. Airoldi, C. B. Burge, Analysis and design of RNA sequencing experiments for identifying isoform regulation. Nat. Methods. 7, 1009–1015 (2010). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3037023/
 
-   A statistical model to estimate expression of alternatively spliced exons and isoforms
+   >A statistical model to estimate expression of alternatively spliced exons and isoforms
 
 1. E. E. Schadt, S. Woo, K. Hao, Bayesian method to predict individual SNP genotypes from gene expression data. Nat. Genet. 44, 603–608 (2012) https://www.ncbi.nlm.nih.gov/pubmed/22484626
 
-   A Bayesian approach to predict SNP genotypes based on RNA expression data
+   >A Bayesian approach to predict SNP genotypes based on RNA expression data
 
 1. J. Dutkowski et al., A gene ontology inferred from molecular networks. Nat. Biotechnol. 31, 38–45 (2013). https://www.ncbi.nlm.nih.gov/pubmed/23242164
 
-   A method to automatically create GO using gene networks
+   >A method to automatically create GO using gene networks
 
 1. M. Hofree, J. P. Shen, H. Carter, A. Gross, T. Ideker, Network-based stratification of tumor mutations. Nat. Methods. 10, 1108–1115 (2013). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866081/
 
-   A network approach for stratification of tumor mutations and subtype clustering
+   >A network approach for stratification of tumor mutations and subtype clustering
 
 1. E. R. Gamazon et al., A gene-based association method for mapping traits using reference transcriptome data. Nat. Genet. 47, 1091–1098 (2015). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4552594/
 
-   A method to associate genetic variation with phenotype
+   >A method to associate genetic variation with phenotype
 
 1. C. Dwork et al., STATISTICS. The reusable holdout: Preserving validity in adaptive data analysis. Science. 349, 636–638 (2015). https://www.ncbi.nlm.nih.gov/pubmed/26250683
 
-   A method to reuse holdout data sets
+   >A method to reuse holdout data sets
 
 1. H. Y. Xiong et al., RNA splicing. The human splicing code reveals new insights into the genetic determinants of disease. Science. 347, 1254806 (2015). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4362528/
 
-   A method to associate genetic variation with splicing and disease
+   >A method to associate genetic variation with splicing and disease
 
 1. B. Wang, J. Zhu, E. Pierson, D. Ramazzotti, S. Batzoglou, Visualization and analysis of single-cell RNA-seq data by kernel-based similarity learning. Nat. Methods. 14, 414–416 (2017). https://www.ncbi.nlm.nih.gov/pubmed/28263960
 
-   A method to cluster single-cell RNA-seq data
+   >A method to cluster single-cell RNA-seq data
 
 1. T. Nguyen, R. Tagett, D. Diaz, S. Draghici, A novel approach for data integration and disease subtyping. Genome Res. 27, 2025–2039 (2017). https://www.ncbi.nlm.nih.gov/pubmed/29066617
 
-   A method to integrate multiple genomic data and cluster disease subtypes
+   >A method to integrate multiple genomic data and cluster disease subtypes
 
 1. R. Middleton et al., IRFinder: assessing the impact of intron retention on mammalian gene expression. Genome Biol. 18, 51 (2017). https://www.ncbi.nlm.nih.gov/pubmed/28298237
 
-   A database of detecting (intron retention) IR from RNA-seq
+   >A database of detecting (intron retention) IR from RNA-seq
 
 1. T. A. Hopf et al., Mutation effects predicted from sequence co-variation. Nat. Biotechnol. 35, 128–135 (2017). https://www.ncbi.nlm.nih.gov/pubmed/28092658
 
-   A method to predict mutational effects considering residue dependencies between positions
+   >A method to predict mutational effects considering residue dependencies between positions
 
 1. V. Y. Kiselev et al., SC3: consensus clustering of single-cell RNA-seq data. Nat. Methods. 14, 483–486 (2017). https://www.ncbi.nlm.nih.gov/pubmed/28346451
 
-   A method to cluster single cell RNA-seq data
+   >A method to cluster single cell RNA-seq data
 
 1. L. Haghverdi, A. T. L. Lun, M. D. Morgan, J. C. Marioni, Batch effects in single-cell RNA-sequencing data are corrected by matching mutual nearest neighbors. Nat. Biotechnol. 36, 421–427 (2018). https://www.nature.com/articles/nbt.4091
 
-   A method for batch correction of single cell RNA-seq data based on the detection of mutual nearest neighbors (MNNs)
+   >A method for batch correction of single cell RNA-seq data based on the detection of mutual nearest neighbors (MNNs)
 
 1. P. Nowell, The clonal evolution of tumor cell populations. Science. 194, 23–28 (1976). https://www.ncbi.nlm.nih.gov/pubmed/959840
 
-   The original idea of “tumor progression results from acquired genetic variability within the original clone allowing sequential selection of more aggressive sublines”
+   >The original idea of “tumor progression results from acquired genetic variability within the original clone allowing sequential selection of more aggressive sublines”
 
 1. N. Beerenwinkel, R. F. Schwarz, M. Gerstung, F. Markowetz, Cancer evolution: mathematical models and computational inference. Syst. Biol. 64, e1–25 (2015). https://www.ncbi.nlm.nih.gov/pubmed/25293804
 
-   A review of mathematical models of cancer evolution
+   >A review of mathematical models of cancer evolution
 
 1. M. M. Hoffman et al., Unsupervised pattern discovery in human chromatin structure through genomic segmentation. Nat. Methods. 9, 473–476 (2012). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3340533/
 
-   A dynamic Bayesian network method for pattern discovery
+   >A dynamic Bayesian network method for pattern discovery
+
 1. R. V. Eck, M. O. Dayhoff, Evolution of the structure of ferredoxin based on living relics of primitive amino Acid sequences. Science. 152, 363–366 (1966). https://www.ncbi.nlm.nih.gov/pubmed/17775169
 
-   Develop the one-letter code used for amino acids by Margaret Dayhoff “the mother and father of bioinformatics”
+   >Develop the one-letter code used for amino acids by Margaret Dayhoff “the mother and father of bioinformatics”
 
 
 **## "The Best" in Genomics**
 1. **Best TF binding prediction:**
 Jens Keilwagen, Stefan Posch, Jan Grau. 2017  Learning from mistakes: Accurate prediction of cell type-specific transcription factor binding. https://www.biorxiv.org/content/early/2017/12/06/230011.
 
-   Tied first place algorithm for 2017 DREAM ENCODE challenge for predicting transcription factors. 
+   >Tied first place algorithm for 2017 DREAM ENCODE challenge for predicting transcription factors. 
+
    1. [Extended Reading] Yuanfang Guan. 2017. GuanLab's Solution to 2017 ENCODE Transcription Factor Binding Site Prediction Challenge (Final Round 1st Place).  https://www.synapse.org/#!Synapse:syn7104742/wiki/407367.
 
-   To be replaced by manuscript. 
+      >To be replaced by manuscript. 
+
    1. [Extended Reading] Daniel Quang, Xiaohui Xie. 2017 FactorNet: a deep learning framework for predicting cell type specific [cell type-specific] transcription factor binding from nucleotide-resolution sequential data. https://www.biorxiv.org/content/early/2017/06/18/151274.
 
-   Best-performing deep learning model (overall ranked #3)
+      >Best-performing deep learning model (overall ranked #3)
+
 1. **Best local assembly:**
 Chong Z, Ruan J, Gao M, Zhou W, Chen T, Fan X, Ding L, Lee AY, Boutros P, Chen J, Chen K. 2017.  novoBreak: local assembly for breakpoint detection in cancer genomes. Nature Methods volume14, pages65–67 (2017) doi:10.1038/nmeth.4084. https://www.nature.com/articles/nmeth.4084.
 
-   Winning solution in 2014 ICGC-TCGA DREAM 8.5 Somatic Mutation Calling Challenge
+   >Winning solution in 2014 ICGC-TCGA DREAM 8.5 Somatic Mutation Calling Challenge
+
 1. **Best functioning prediction:**
 You, Ronghui, et al. "GOLabeler: Improving Sequence-based Large-scale Protein Function Prediction by Learning to Rank." bioRxiv (2017): 145763. https://www.ncbi.nlm.nih.gov/pubmed/29522145.
 
-   GOLabeler (CAFA3 winner), Rank-learning. 
+   >GOLabeler (CAFA3 winner), Rank-learning. 
+
       1. [Extended Reading] Gong, Qingtian, Wei Ning, and Weidong Tian. "GoFDR: a sequence alignment based method for predicting protein functions." Methods 93 (2016): 3-14. https://www.ncbi.nlm.nih.gov/pubmed/26277418.
 
-   GoFDR (CAFA2 winner), by identifying ‘functionally discriminative residues’
+         >GoFDR (CAFA2 winner), by identifying ‘functionally discriminative residues’
+
       1. [Extended Reading] Guan Y, Myers CL, Hess DC, Barutcuoglu Z, Caudy AA, Troyanskaya OG. Predicting gene function in a hierarchical context with an ensemble of classifiers. Genome Biol. 2008;9 Suppl 1:S3. doi: 10.1186/gb-2008-9-s1-s3. Epub 2008 Jun 27. https://www.ncbi.nlm.nih.gov/pubmed/18613947.
 
-   First place in MouseFunc benchmark (first function prediction benchmark when microarray became available)
+         >First place in MouseFunc benchmark (first function prediction benchmark when microarray became available)
+
 1. **Best gene expression prediction:**
 Tapio Pahikkala. Antti Airola.  RLScore: Regularized Least-Squares Learners. Journal of Machine Learning Research 17 (2016) 1-5. http://www.jmlr.org/papers/volume17/16-470/16-470.pdf.
 
-   Best performing in Gene Essentiality Sub 3.
+   >Best performing in Gene Essentiality Sub 3.
+
    1. [Extended Reading]  Jianhua Ruan. 2010. A Top-Performing Algorithm for the DREAM3 Gene Expression Prediction Challenge. PLoS One 5(2): e8944. http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0008944. [to be replaced with a newer one]
 
-   Winning solution for gene level prediction. 
+      >Winning solution for gene level prediction. 
+
    1. [Extended Reading]  [To add our sub 2 paper.]
-      1. Check if sub1 was published. 
+
+      >Check if sub1 was published. 
