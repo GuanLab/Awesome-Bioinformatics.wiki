@@ -1,4 +1,4 @@
-**A. GENOMICS**
+*A. GENOMICS*
 
 **"The Essentials" in Genomics**
 1. Lipman, DJ; Pearson, WR (1985). "Rapid and sensitive protein similarity searches". Science. 227 (4693): 1435–41. doi:10.1126/science.2983426. PMID 2983426. https://www.ncbi.nlm.nih.gov/pubmed/2983426
