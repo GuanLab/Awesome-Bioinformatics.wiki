@@ -60,20 +60,22 @@
    
 1. Michael S. Lawrence, Petar Stojanov[…] Gad Getz.  Mutational heterogeneity in cancer and the search for new cancer-associated genes. Nature volume499, pages214–218 (11 July 2013) doi:10.1038/nature12213. https://www.ncbi.nlm.nih.gov/pubmed/23770567.
 
-   Major international projects are underway that are aimed at creating a comprehensive catalogue of all the genes responsible for the initiation and progression of cancer. These studies involve the sequencing of matched tumour-normal samples followed by mathematical analysis to identify those genes in which mutations occur more frequently than expected by random chance. Here we describe a fundamental problem with cancer genome studies: as the sample size increases, the list of putatively significant genes produced by current analytical methods burgeons into the hundreds. The list includes many implausible genes (such as those encoding olfactory receptors and the muscle protein titin), suggesting extensive false-positive findings that overshadow true driver events. We show that this problem stems largely from mutational heterogeneity and provide a novel analytical methodology, MutSigCV, for resolving the problem. 
+   >Landmark tumor heterogeneity and cancer gene identification.
+   
+   >Major international projects are underway that are aimed at creating a comprehensive catalogue of all the genes responsible for the initiation and progression of cancer. These studies involve the sequencing of matched tumour-normal samples followed by mathematical analysis to identify those genes in which mutations occur more frequently than expected by random chance. Here we describe a fundamental problem with cancer genome studies: as the sample size increases, the list of putatively significant genes produced by current analytical methods burgeons into the hundreds. The list includes many implausible genes (such as those encoding olfactory receptors and the muscle protein titin), suggesting extensive false-positive findings that overshadow true driver events. We show that this problem stems largely from mutational heterogeneity and provide a novel analytical methodology, MutSigCV, for resolving the problem. 
 
-   Landmark tumor heterogeneity and cancer gene identification.
    1. [Extended Reading] Large-scale identification, mapping, and genotyping of single-nucleotide polymorphisms in the human genome. DG Wang, JB Fan, CJ Siao, A Berno, P Young, R Sapolsky, G Ghandour, ...Science 280 (5366), 1077-1082. https://www.ncbi.nlm.nih.gov/pubmed/9582121.
 
-      Single-nucleotide polymorphisms (SNPs) are the most frequent type of variation in the human genome, and they provide powerful tools for a variety of medical genetic studies. In a large-scale survey for SNPs, 2.3 megabases of human genomic DNA was examined by a combination of gel-based sequencing and high-density variation-detection DNA chips. A total of 3241 candidate SNPs were identified, and a genetic map was constructed showing the location of 2227 of these SNPs. Prototype genotyping chips were developed that allow simultaneous genotyping of 500 SNPs. The results provide a characterization of human diversity at the nucleotide level and demonstrate the feasibility of large-scale identification of human SNPs.
+      >Single-nucleotide polymorphisms (SNPs) are the most frequent type of variation in the human genome, and they provide powerful tools for a variety of medical genetic studies. In a large-scale survey for SNPs, 2.3 megabases of human genomic DNA was examined by a combination of gel-based sequencing and high-density variation-detection DNA chips. A total of 3241 candidate SNPs were identified, and a genetic map was constructed showing the location of 2227 of these SNPs. Prototype genotyping chips were developed that allow simultaneous genotyping of 500 SNPs. The results provide a characterization of human diversity at the nucleotide level and demonstrate the feasibility of large-scale identification of human SNPs.
+
    1. [Extended Reading] Discovery and saturation analysis of cancer genes across 21 tumour types. Lawrence MS, Stojanov P, Mermel CH, Robinson JT, Garraway LA, Golub TR, Meyerson M, Gabriel SB,Lander ES, Getz G. Nature. 2014 Jan 23; 505(7484):495-501. https://www.ncbi.nlm.nih.gov/pubmed/24390350.
 
+      >Tumor mutations saturate as you sequence more.  
    
-
-   Tumor mutations saturate as you sequence more.  
 1. Alipanahi B, Delong A, Weirauch MT, Frey BJ.  2015 Predicting the sequence specificities of DNA- and RNA-binding proteins by deep learning. Nat Biotechnol. 2015 Aug;33(8):831-8. doi: 10.1038/nbt.3300. Epub 2015 Jul 27. https://www.nature.com/articles/nbt.3300.
    
-   First deep learning paper in genomics. 
+   >First deep learning paper in genomics. 
+
    1. [Extended Reading]: Zhou J, Troyanskaya O.  2015. Predicting effects of noncoding variants with deep learning-based sequence model. Nat Methods. 2015 Oct;12(10):931-4. doi: 10.1038/nmeth.3547. Epub 2015 Aug 24. https://www.ncbi.nlm.nih.gov/pubmed/26301843.
    1. Almost same time publication to the listed paper. 
 1. Eran Segal , Yvonne Fondufe-Mittendorf , Lingyi Chen, AnnChristine Tha˚stro¨m , Yair Field, Irene K. Moore, Ji-Ping Z. Wang, Jonathan Widom.  A genomic code for nucleosome positioning.  Nature; London Vol. 442, Iss. 7104,  (Aug 17, 2006): 772-8. https://www.nature.com/articles/nature04979.
