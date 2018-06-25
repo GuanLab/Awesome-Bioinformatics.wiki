@@ -4,6 +4,7 @@
 1. Lipman, DJ; Pearson, WR (1985). "Rapid and sensitive protein similarity searches". Science. 227 (4693): 1435–41. doi:10.1126/science.2983426. PMID 2983426. https://www.ncbi.nlm.nih.gov/pubmed/2983426
 
    >The FASTA paper. 
+
    >An algorithm that searches for similarities between newly determined amino acid sequences and previously known amino acid sequences allows for more efficient protein database searches in for scientists.  The algorithm finds regions of similar sequence and scores them based upon how much they resemble each other using an amino acid replacability matrix. A higher matrix score indicates amino acid replacements which occur more often during evolution. The implementation of this algorithm into microcomputers will allow sensitive protein database searches to become a routine procedure for molecular biologists.
 
       1. [Extended Reading] The BLAST paper: Altschul SF, Gish W, Miller W, Myers EW, Lipman DJ. 1990. Basic local alignment search tool. J Mol Biol. 1990 Oct 5;215(3):403-10. https://www.ncbi.nlm.nih.gov/pubmed/2231712
