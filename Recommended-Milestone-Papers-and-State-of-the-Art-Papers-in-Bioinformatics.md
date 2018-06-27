@@ -25,17 +25,17 @@ Dimitris Anastassiou (Columbia University), Margit Bermeister (University of Mic
 ‘Originality’ is the overall guide of selection of all papers. 
 
 ‘The essentials’ 
-Prioritization criteria:  The milestone papers without which, the history of bioinformatics would be altered in a bad way.
-‘The popular’  
+>Prioritization criteria:  The milestone papers without which, the history of bioinformatics would be altered in a bad way.
 
+‘The popular’  
 Prioritization criteria:  the ‘hot’ papers in the field
-1) ‘First’ over ‘follow-ups’ and ‘improvements’
-2)  Technical correctness
-3)  Broader impact or longer impact
+>1) ‘First’ over ‘follow-ups’ and ‘improvements’
+>2)  Technical correctness
+>3)  Broader impact or longer impact
 
 ‘The best’ 
-Prioritization criteria: the winning solutions in different benchmark studies.
-1) Original research paper from winners over 3rd party review paper
-2) Credential in the competition. 
-3) ‘Real data’ over  ‘simulated’
+>Prioritization criteria: the winning solutions in different benchmark studies.
+>1) Original research paper from winners over 3rd party review paper
+>2) Credential in the competition. 
+>3) ‘Real data’ over  ‘simulated’
 
