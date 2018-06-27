@@ -22,6 +22,8 @@ with the nominations of papers from (alphabetically):
 Dimitris Anastassiou (Columbia University), Margit Bermeister (University of Michigan), Paul Boutros (University of Toronto), Steven Brenner (University of California, Berkeley), Gerald Higgins (University of Michigan), Michael Hoffman (Univeersity of Toronto), Xiuzhen Huang (University of Akansas), Curtis Huttenhower (Harvard), Bo Li (UT Southwestern), Hongdong Li (Central South University), Hongyang Li (University of Michigan), Jun Li (University of Michigan), Stephen Lindsly (University of Michigan), Gilbert Omenn (University of Michigan), Steven Parker (University of Michigan), Daniel Quang (University of Michigan), Chen Ran (Caltech), Julio Saez-Rodriguez (RWTH-Aachen University), Srijan Sen (University of Michigan), Chen Sun (University of Michigan), Shaocheng Wu (University of Michigan), Mi Yang (RWTH-Aachen University), Chengxin Zhang (University of Michigan), Hongjiu Zhang (University of Michigan), Yan Zhang (Ohio State), Yang Zhang (University of Michigan), Kaiyi Zhu (Columbia University).
 
 
+**We invited/invite paper proposals by the following criteria:**
+
 ‘Originality’ is the overall guide of selection of all papers. 
 
 ‘The essentials’ 
