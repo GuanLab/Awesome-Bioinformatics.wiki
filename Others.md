@@ -1,0 +1,2 @@
+John P. A. Ioannidis. Why Most Published Research Findings Are False.   PLoS Med. 2005 Aug;2(8):e124. Epub 2005 Aug 30.
+	[Extended Reading] Goodman S, Greenland S. PLoS Med. 2007 Apr;4(4):e168. Why most published research findings are false: problems in the analysis.
