@@ -72,13 +72,16 @@ b. Fisher, 1921. Studies in crop variation. https://digital.library.adelaide.edu
 1. **Best Survival Model:**
 Guan, Y. 2015.  Generalizing​ ​right-censored​ ​data​ ​into​ ​standard​ ​regression​ ​problem​ ​through​ ​complete ranking. http://guanlab.ccmb.med.umich.edu/yuanfang/Guan_rank.pdf.
 
-   Best-performing survival model in 2015 ALS Prize4Life DREAM challenge, the 2017 Multiple Myeloma DREAM challenge.  Generalizing right censored data to standard regression problem.
+   >Best-performing survival model in 2015 ALS Prize4Life DREAM challenge, the 2017 Multiple Myeloma DREAM challenge.  Generalizing right censored data to standard regression problem.
+
       1. [Extended Reading]  Huang Z, Zhang H, Boss J, Goutman SA, Mukherjee B, Dinov ID, Guan Y; Pooled Resource Open-Access ALS Clinical Trials Consortium. 2017. Complete hazard ranking to analyze right-censored data: An ALS survival study. PLoS Comput Biol. 2017 Dec 18;13(12):e1005887. doi: 10.1371/journal.pcbi.1005887. eCollection 2017 Dec. https://www.ncbi.nlm.nih.gov/pubmed/29253881.
 
-   Best-performing survival model in 2015 ALS Prize4Life DREAM challenge
+         >Best-performing survival model in 2015 ALS Prize4Life DREAM challenge
+
 1. **Best model for mixed cohorts:**
 Zhu F, Panwar B, Dodge HH, Li H, Hampstead BM, Albin RL, Paulson HL, Guan Y. COMPASS: A computational model to predict changes in MMSE scores 24-months after initial assessment of Alzheimer's disease. Sci Rep. 2016 Oct 5;6:34567. doi: 10.1038/srep34567. https://www.nature.com/articles/srep34567.
 
-   Winning model’s base learner for Alzheimer’s BigData Challenge, Rheumatoid Arthritis Challenge, ALS Prize4Life DREAM challenge, Multiple Myeloma DREAM challenge, adaptive GPR. 
+   >Winning model’s base learner for Alzheimer’s BigData Challenge, Rheumatoid Arthritis Challenge, ALS Prize4Life DREAM challenge, Multiple Myeloma DREAM challenge, adaptive GPR. 
+
 1. **Best Cox parameter tuning:**
 [to update with original research paper published]
