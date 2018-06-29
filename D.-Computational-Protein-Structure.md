@@ -35,13 +35,16 @@
 **## "The Best" in Computational Protein Structure**
 1. Jianyi Yang, Renxiang Yan, Ambrish Roy, Dong Xu, Jonathan Poisson, Yang Zhang.  The I-TASSER Suite: Protein structure and function prediction. Nature Methods, 12: 7-8 (2015). https://www.nature.com/articles/nmeth.3213.
 
-   CASP8-CASP12 winner
+   >CASP8-CASP12 winner
+
       1. [Extended Reading] Zhang, Chengxin, et al. "Template‐based and free modeling of I‐TASSER and QUARK pipelines using predicted contact maps in CASP12." Proteins: Structure, Function, and Bioinformatics (2017). https://www.semanticscholar.org/paper/Template-based-and-free-modeling-of-I-TASSER-and-in-Zhang-Mortuza/17c8828f275a6b9b128081530f081c3505c9aa23.
 
-   Summary of I-TASSER and QUARK 
+         >Summary of I-TASSER and QUARK 
+
 1. Ovchinnikov, Sergey, et al. "Protein structure prediction using Rosetta in CASP12." Proteins: Structure, Function, and Bioinformatics (2017). https://www.ncbi.nlm.nih.gov/pubmed/28940798. [if replace with original publication]
 
-   This is THE Rosetta (CASP12 winner).
+   >This is THE Rosetta (CASP12 winner).
+
 1. Nicholas A. Marze, Jeliazko R. Jeliazkov, Shourya S. Roy Burman, Scott E. Boyken, Frank DiMaio, Jeffrey J. Gray. Modeling oblong proteins and water-mediated interfaces with RosettaDock in CAPRI rounds 28–35. Proteins: Structure, Function, and Bioinformatics. Volume 85, Issue 3, pages 479–486, March 2017. https://www.ncbi.nlm.nih.gov/pubmed/27667482.
 
-   Best docking and what is missing currently.
+   >Best docking and what is missing currently.
