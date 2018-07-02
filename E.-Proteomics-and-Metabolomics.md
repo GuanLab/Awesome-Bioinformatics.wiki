@@ -94,13 +94,15 @@
 1. **Best phophoproteomics:**
 Zhu F, Guan Y. Predicting dynamic signaling network response under unseen perturbations.Bioinformatics. 2014 Oct;30(19):2772-8. doi: 10.1093/bioinformatics/btu382. Epub 2014 Jun 11. https://www.ncbi.nlm.nih.gov/pubmed/24919880.
 
-   To determine the technical soundness of the two, to identify alternatives
+   >To determine the technical soundness of the two, to identify alternatives
 
-   Best phosphorylation time-series dynamic prediction (to determine if artifacts in performance)
+   >Best phosphorylation time-series dynamic prediction (to determine if artifacts in performance)
+
       1. [Extended Reading] Nicolas Guex, Eugenia Migliavacca, Ioannis Xenarios. 2010. Multiple Imputations Applied to the DREAM3 Phosphoproteomics Challenge: A Winning Strategy. PLoS ONE 5(1): e8012. https://doi.org/10.1371/journal.pone.0008012.
 
-   Best imputation method (to study if simulated data. Remove if so)
+         >Best imputation method (to study if simulated data. Remove if so)
+
 1. **Best proteomics:**
 Hongyang Li, Yuanfang Guan, 2018. Guanlab's solution to the 2018 NCI-CPTAC DREAM Proteogenomics Challenge https://www.synapse.org/#!Synapse:syn11522015/wiki/496744.
 
-   Best proteomics, phosphorylation level prediction based on functional genomic data.
+   >Best proteomics, phosphorylation level prediction based on functional genomic data.
