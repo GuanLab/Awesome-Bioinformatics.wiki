@@ -57,20 +57,30 @@ considerably increased depth. The depth of representations is of central importa
 
 **# "The Best" in Medical Images and Signal(ing)**
 1. Ben Graham. 2015.  Kaggle Diabetic Retinopathy Detection competition report. https://drive.google.com/file/d/1NSHBVwYFs2ts_fDiGEHEzamq_rR0spNd/view?usp=sharing
+
 1. Aäron van den Oord, Iryna Korshunova, Jeroen Burms, Jonas Degrave, Lionel Pigou, Pieter Buteneers, Sander Dieleman.  National Data Science Bowl model documentation https://drive.google.com/file/d/16YvWULaKJ-C_Zn0YJ2BTfEcbjXRQipwr/view?usp=sharing
 
-   2015 First Data Science Bowl Winning Solution, sea small animal classification, end-to-end classification model
+   >2015 First Data Science Bowl Winning Solution, sea small animal classification, end-to-end classification model
+
 1. Tencia Lee, Qi Liu, 2016 Automatic Left ventricle volume calculation in cardiac MRI using Convolutional Neural Network https://drive.google.com/file/d/1IBlso7GIA_vg8hsnpDQCVuTYhP3rKTpL/view?usp=sharing
 
-   2016 Second Data Science Bowl Winning Solution, heart ventricle segmentation, segmentation model
+   >2016 Second Data Science Bowl Winning Solution, heart ventricle segmentation, segmentation model
+
       1. [Extended Reading] Olaf Ronneberger, Philipp Fischer, and Thomas Brox. 2015. U-Net: Convolutional Networks for Biomedical Image Segmentation. https://arxiv.org/pdf/1505.04597.pdf
+
       1. [Extended Reading] Ultrasound nerve writeup.
+
 1. Fangzhou Liao, Ming Liang, Zhe Li, Xiaolin Hu,  Sen Song.  Evaluate the Malignancy of Pulmonary Nodules Using the 3D Deep Leaky Noisy-or Network https://arxiv.org/pdf/1711.08324.pdf
 
-   2017 Third Data Science Bowl Winning Solution, lung cancer, 3D RCNN
+   >2017 Third Data Science Bowl Winning Solution, lung cancer, 3D RCNN
+
 1. 2018 Data Science Bowl Top Solution Collection Put together by Yuanfang Guan (Gold Medal rank #9/3634 teams) from Kaggle Discussion Threads https://docs.google.com/document/d/1esAd0DbigZkDhjZ7omjtNC3sWTidqoUQnvozeJdBcg0/edit?usp=sharing
+
 1. Candidates: 1. Brain mri. Tadpole TeamAlgosForGood8 AD (can combine with iseg-2017 MRI http://iseg2017.web.unc.edu/rules/results/ , WMH, as one reading)
+
 1. [one spot reserved for result paper for menaloma segmentation/classification  -wait for results, or combine with tencia’s paper if no new method]
+
 1. [one spot reserved for a signal competition papers]
+
 1. [one spot for physionet winner, expected on Sep 1 to meet fall semester timeline. [https://www.physionet.org/challenge/2018/](https://www.physionet.org/challenge/2018/)]
 
